@@ -1,0 +1,46 @@
+﻿<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <title>Лабораторна робота №3 - Варіант 2</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Звіт з лабораторної роботи №3</h1>
+        <p>Студент групи КІУКІу-24-1, Баришев Ярослав</p>
+    </header>
+    <hr>
+
+    <main>
+        <h2>Галерея зображень з керуванням DOM</h2>
+
+        <section class="controls">
+            <h3>Налаштування вибраного фото</h3>
+            <label>Ширина: <input type="number" id="widthInput" value="200"> px</label>
+            <label>Висота: <input type="number" id="heightInput" value="150"> px</label>
+            <label>Рамка: <input type="number" id="borderInput" value="2"> px</label>
+            <label>Alt текст: <input type="text" id="altInput"></label>
+            <button onclick="updateImage()">Застосувати зміни</button>
+        </section>
+
+        <div class="move-buttons">
+            <button onclick="moveUp()">↑ Вище</button>
+            <button onclick="moveDown()">↓ Нижче</button>
+        </div>
+
+        <div id="gallery" class="gallery-container">
+            <img src="guitar.png" alt="Природа" class="gallery-item selected" onclick="selectImage(this)">
+            <img src="chess.png" alt="Техніка" class="gallery-item" onclick="selectImage(this)">
+            <img src="sword.png" alt="Місто" class="gallery-item" onclick="selectImage(this)">
+        </div>
+    </main>
+
+    <hr>
+    <footer>
+        <p>&copy; 2025 Всі права захищені. Створено в рамках ЛР №3.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
